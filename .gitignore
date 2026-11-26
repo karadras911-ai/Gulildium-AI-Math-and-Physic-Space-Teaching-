@@ -1,0 +1,12 @@
+# dependencies
+node_modules
+
+# next.js
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# secrets: every env file is ignored except the committed template
+.env*
+!.env.example

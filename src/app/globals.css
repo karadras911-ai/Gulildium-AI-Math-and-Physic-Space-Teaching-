@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+/* The --gd-* values are set on <html> from src/config/visualStyle.ts. */
+@theme inline {
+  --color-gold: var(--gd-gold);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--gd-space-edge);
+  color: var(--gd-text);
+}
+
+@layer components {
+  .gd-panel {
+    background: var(--gd-panel-bg);
+    border: var(--gd-panel-border);
+    border-radius: var(--gd-panel-radius);
+    -webkit-backdrop-filter: blur(var(--gd-panel-blur));
+    backdrop-filter: blur(var(--gd-panel-blur));
+  }
+}
